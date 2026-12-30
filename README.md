@@ -2,6 +2,8 @@
 
 [Играть бесплатно](https://orbit-math-demo.vigilantgibbon512.chatgpt.site/) · [Play in English](https://orbit-math-demo.vigilantgibbon512.chatgpt.site/en.html)
 
+[Бесплатный лист с ответами для урока · Free worksheet with answers](lesson.md)
+
 ![Счёт на орбите](cover.png)
 
 Пять примеров на сложение и вычитание в пределах 20. Выберите ответ мышью или касанием. После каждого примера игра покажет правильный ответ. Кнопка «Повторить» даёт новый набор задач. Нет таймера, регистрации и таблицы лидеров.
